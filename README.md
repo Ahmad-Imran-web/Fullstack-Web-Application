@@ -230,7 +230,7 @@ npm test
 }
 ```
 
-**Task Status Values:**
+**Task's Status Values:**
 - `pending` (default)
 - `in-progress`
 - `completed`
