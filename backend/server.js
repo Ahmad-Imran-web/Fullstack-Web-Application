@@ -115,10 +115,5 @@ const connectDB = async () => {
   }
 };
 
-app.listen(PORT, async () => {
-  console.log(`🚀 Server on http://localhost:${PORT}`);
-  const ok = await connectDB();
-  if (!ok) console.warn('⚠️  MongoDB not connected. Set MONGODB_URI for auth/tasks.');
-});
-
+export { connectDB };
 export default app;
